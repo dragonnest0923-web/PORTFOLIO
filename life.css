@@ -291,7 +291,8 @@ body.is-locked {
   background: rgba(11, 12, 10, 0.55);
   opacity: 0;
   visibility: hidden;
-  transition: opacity 0.28s var(--ease), visibility 0.28s linear;
+  /* Out: let the water drain before the overlay fades away. */
+  transition: opacity 0.4s var(--ease) 0.3s, visibility 0s linear 0.7s;
 }
 
 .lightbox-end[hidden] {
@@ -301,9 +302,12 @@ body.is-locked {
 .lightbox-end.is-open {
   opacity: 1;
   visibility: visible;
+  transition: opacity 0.28s var(--ease), visibility 0s linear 0s;
 }
 
 .lightbox-end-card {
+  position: relative;
+  overflow: hidden;
   width: min(24rem, 100%);
   padding: clamp(1.5rem, 4vw, 2.25rem);
   border: 1px solid var(--line);
@@ -319,52 +323,73 @@ body.is-locked {
   transform: none;
 }
 
-.lightbox-end-eyebrow {
-  margin: 0 0 0.75rem;
-  font-size: 0.68rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--accent);
+/* The card fills up like a glass of water: a tinted layer rises from
+   the bottom with two slow crests riding its surface. */
+.lightbox-end-water {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: #ecd2c4;
+  transform: translateY(101%);
+  transition: transform 1.1s cubic-bezier(0.32, 0.08, 0.28, 1);
 }
 
-.lightbox-end-title {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: clamp(1.6rem, 5vw, 2rem);
-  line-height: 1.1;
-  color: var(--ink);
+.lightbox-end.is-open .lightbox-end-water {
+  transform: translateY(0);
 }
 
-.lightbox-end-note {
-  margin: 0.6rem 0 0;
-  font-size: 0.82rem;
-  line-height: 1.6;
-  color: var(--muted);
+/* Two wide, shallow crests riding the surface so the waterline never
+   reads as a straight line. */
+.lightbox-end-water i {
+  position: absolute;
+  top: -120px;
+  left: -50%;
+  width: 200%;
+  height: 120px;
+  border-radius: 50%;
+  background: inherit;
+  animation: end-tide 7s ease-in-out infinite alternate;
 }
 
-.lightbox-end-actions {
-  display: flex;
-  justify-content: center;
-  gap: 0.6rem;
-  margin-top: 1.4rem;
+.lightbox-end-water i:last-child {
+  top: -102px;
+  animation-duration: 11s;
+  animation-direction: alternate-reverse;
 }
 
-.lightbox-end-actions button {
-  padding: 0.6rem 1.1rem;
-  border: 1px solid var(--line-strong);
-  border-radius: 999px;
-  background: none;
-  color: var(--ink);
-  font: inherit;
-  font-size: 0.78rem;
-  letter-spacing: 0.04em;
-  cursor: pointer;
-  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+@keyframes end-tide {
+  from {
+    transform: translateX(-18%);
+  }
+  to {
+    transform: translateX(18%);
+  }
 }
 
-.lightbox-end-actions button:hover,
-.lightbox-end-actions button:focus-visible {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
+/* Copy rises with the water rather than sitting on top of it. */
+.lightbox-end-card > *:not(.lightbox-end-water) {
+  position: relative;
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.lightbox-end.is-open .lightbox-end-card > *:not(.lightbox-end-water) {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.45s var(--ease) 0.3s, transform 0.45s var(--ease) 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox-end-water,
+  .lightbox-end-water i,
+  .lightbox-end-card,
+  .lightbox-end-card > *:not(.lightbox-end-water) {
+    animation: none;
+    transition: none;
+  }
+
+  .lightbox-end-card > *:not(.lightbox-end-water) {
+    opacity: 1;
+    transform: none;
+  }
 }
