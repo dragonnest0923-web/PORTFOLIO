@@ -1,0 +1,337 @@
+<!doctype html>
+<!--
+  EDIT GUIDE — every section marked SAMPLE is placeholder text.
+  Replace: your name (title, brand, hero, footer), the role line and
+  intro, location/focus/status, the four projects, the about copy,
+  the three experience rows, the email and social links.
+  Carl's Life items are edited in life-data.js; your files go in life/.
+  Colours and type live in styles.css (:root variables).
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f3ec" />
+    <meta name="description" content="Portfolio of Your Name — product designer and front-end developer." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <title>Your Name — Product Designer &amp; Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Your Name — home">
+          <span class="brand-mark">YN</span>
+          <span class="brand-name">Your Name</span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#life">Carl’s Life</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="header-cta" href="mailto:hello@yourname.com">
+          Get in touch
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6" /></svg>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+          <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="eyebrow reveal">
+            <span class="dot" aria-hidden="true"></span>
+            Portfolio — 2026
+          </p>
+
+          <h1 class="hero-title reveal">Your <em>Name</em></h1>
+
+          <div class="hero-meta">
+            <div class="hero-col reveal">
+              <p class="hero-role">Product designer &amp; front-end developer</p>
+              <p class="hero-lede">
+                I design calm, legible interfaces for complicated products — then build them in
+                the browser myself. Ten years of product work across finance, publishing and
+                public services.
+              </p>
+            </div>
+
+            <dl class="hero-facts reveal">
+              <div><dt>Based in</dt><dd>Manila, Philippines</dd></div>
+              <div><dt>Focus</dt><dd>Product &amp; interface</dd></div>
+              <div><dt>Status</dt><dd>Open to select projects</dd></div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Product design</span><span>Design systems</span><span>Front-end</span
+          ><span>Accessibility</span><span>Editorial layout</span><span>Motion</span>
+          <span>Product design</span><span>Design systems</span><span>Front-end</span
+          ><span>Accessibility</span><span>Editorial layout</span><span>Motion</span>
+        </div>
+      </div>
+
+      <section class="section" id="work">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="section-index">01</span>
+            <h2 class="section-title">Selected work</h2>
+            <p class="section-note">Four projects, 2023—2026</p>
+          </header>
+
+          <ol class="work-list">
+            <li class="work reveal">
+              <a class="work-link" href="#contact">
+                <div class="work-thumb thumb-atlas" aria-hidden="true">
+                  <span class="work-num">01</span>
+                </div>
+                <div class="work-body">
+                  <p class="work-kicker">Design &amp; front-end · 2026</p>
+                  <h3 class="work-title">Northwind Atlas</h3>
+                  <p class="work-desc">
+                    An offline-first mapping tool that lets coastal field teams annotate,
+                    photograph and share a shoreline without a signal. Built around a paper-like
+                    canvas and a keyboard-first editor.
+                  </p>
+                  <ul class="tags">
+                    <li>Product design</li>
+                    <li>React</li>
+                    <li>Offline data</li>
+                  </ul>
+                </div>
+                <span class="work-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16"><path d="M3 13 13 3M5 3h8v8" /></svg>
+                </span>
+              </a>
+            </li>
+
+            <li class="work reveal">
+              <a class="work-link" href="#contact">
+                <div class="work-thumb thumb-ledger" aria-hidden="true">
+                  <span class="work-num">02</span>
+                </div>
+                <div class="work-body">
+                  <p class="work-kicker">Design system · 2025</p>
+                  <h3 class="work-title">Ledger</h3>
+                  <p class="work-desc">
+                    A personal-finance app rebuilt on a readable typographic system: 44 components,
+                    one spacing scale and a documented contrast rule for every state. Adoption
+                    went from three squads to nine in a year.
+                  </p>
+                  <ul class="tags">
+                    <li>Design system</li>
+                    <li>TypeScript</li>
+                    <li>Documentation</li>
+                  </ul>
+                </div>
+                <span class="work-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16"><path d="M3 13 13 3M5 3h8v8" /></svg>
+                </span>
+              </a>
+            </li>
+
+            <li class="work reveal">
+              <a class="work-link" href="#contact">
+                <div class="work-thumb thumb-notes" aria-hidden="true">
+                  <span class="work-num">03</span>
+                </div>
+                <div class="work-body">
+                  <p class="work-kicker">Editorial platform · 2024</p>
+                  <h3 class="work-title">Field Notes</h3>
+                  <p class="work-desc">
+                    A slow-reading journal for a research studio: long-form layouts, an audio
+                    edition and print styles that produce a real pamphlet from the same markup.
+                  </p>
+                  <ul class="tags">
+                    <li>Editorial</li>
+                    <li>CSS architecture</li>
+                    <li>Print</li>
+                  </ul>
+                </div>
+                <span class="work-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16"><path d="M3 13 13 3M5 3h8v8" /></svg>
+                </span>
+              </a>
+            </li>
+
+            <li class="work reveal">
+              <a class="work-link" href="#contact">
+                <div class="work-thumb thumb-studio" aria-hidden="true">
+                  <span class="work-num">04</span>
+                </div>
+                <div class="work-body">
+                  <p class="work-kicker">Identity &amp; site · 2023</p>
+                  <h3 class="work-title">The Workshop</h3>
+                  <p class="work-desc">
+                    Naming, identity and a studio site for a two-person furniture workshop — a
+                    quiet grid, a print catalogue and a workshop diary that updates itself.
+                  </p>
+                  <ul class="tags">
+                    <li>Identity</li>
+                    <li>Art direction</li>
+                    <li>Web</li>
+                  </ul>
+                </div>
+                <span class="work-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 16 16"><path d="M3 13 13 3M5 3h8v8" /></svg>
+                </span>
+              </a>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap about-grid">
+          <header class="section-head reveal">
+            <span class="section-index">02</span>
+            <h2 class="section-title">About</h2>
+          </header>
+
+          <div class="about-body">
+            <p class="about-statement reveal">
+              I like problems where the interface is the product — where a good decision about
+              spacing or wording removes a whole screen.
+            </p>
+            <div class="about-cols">
+              <p class="reveal">
+                I started as a front-end developer, moved into product design, and never gave up
+                the code. That means I sketch in the browser early, test with real content, and
+                ship with the engineers rather than handing over a file.
+              </p>
+              <p class="reveal">
+                Most of my work is quiet: internal tools, records systems, publishing platforms.
+                I care about readability, keyboard access, and interfaces that still make sense
+                at 3× zoom or on a five-year-old phone.
+              </p>
+            </div>
+
+            <div class="capabilities reveal">
+              <h3 class="capabilities-title">What I do</h3>
+              <ul class="capabilities-list">
+                <li>Product &amp; interaction design</li>
+                <li>Design systems &amp; tokens</li>
+                <li>Front-end: React, TypeScript, CSS</li>
+                <li>Accessibility &amp; semantics</li>
+                <li>Editorial &amp; type-led layout</li>
+                <li>Prototyping &amp; motion</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="section-index">03</span>
+            <h2 class="section-title">Experience</h2>
+          </header>
+
+          <ol class="timeline">
+            <li class="timeline-row reveal">
+              <span class="timeline-years">2023 — Now</span>
+              <div class="timeline-role">
+                <h3>Independent</h3>
+                <p>Product designer &amp; developer</p>
+              </div>
+              <p class="timeline-note">
+                Design and build for small teams — research, interface, front-end, launch.
+              </p>
+            </li>
+            <li class="timeline-row reveal">
+              <span class="timeline-years">2020 — 2023</span>
+              <div class="timeline-role">
+                <h3>Studio Lark</h3>
+                <p>Senior product designer</p>
+              </div>
+              <p class="timeline-note">
+                Led the design system and the record-keeping product used by 40,000 caseworkers.
+              </p>
+            </li>
+            <li class="timeline-row reveal">
+              <span class="timeline-years">2017 — 2020</span>
+              <div class="timeline-role">
+                <h3>Northlight</h3>
+                <p>Front-end developer</p>
+              </div>
+              <p class="timeline-note">
+                Rebuilt a publishing platform around accessible components and print styles.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="life">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="section-index">04</span>
+            <h2 class="section-title">Carl’s Life</h2>
+            <p class="section-note">Photos &amp; documents</p>
+          </header>
+
+          <p class="life-intro reveal">
+            A shelf for the things that don’t fit in a case study — photographs, letters,
+            clippings and documents. New items are added here as they arrive.
+          </p>
+
+          <ol class="life-grid reveal" data-life-grid></ol>
+
+          <noscript>
+            <p class="life-empty">This shelf needs JavaScript enabled to show its items.</p>
+          </noscript>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="wrap">
+          <p class="contact-eyebrow reveal">
+            <span class="dot" aria-hidden="true"></span>
+            Available from March 2026
+          </p>
+          <h2 class="contact-title reveal">Have something<br /><em>in mind?</em></h2>
+          <a class="contact-email reveal" href="mailto:hello@yourname.com">
+            hello@yourname.com
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" /></svg>
+          </a>
+          <ul class="contact-links reveal">
+            <li><a href="#">GitHub</a></li>
+            <li><a href="#">LinkedIn</a></li>
+            <li><a href="#">Read.cv</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span data-year>2026</span> Your Name</p>
+        <p class="footer-note">Designed and built in the browser.</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="life-data.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
