@@ -76,11 +76,15 @@ if (lifeGrid) {
       ? `<p class="life-text">${esc(item.caption || item.body)}</p>`
       : '';
 
-  if (!Array.isArray(window.LIFE_ITEMS) || window.LIFE_ITEMS.length === 0) {
+  const all = Array.isArray(window.LIFE_ITEMS) ? window.LIFE_ITEMS : [];
+  const limit = Number(lifeGrid.dataset.lifeLimit || 0);
+  const items = limit > 0 ? all.slice(0, limit) : all;
+
+  if (items.length === 0) {
     lifeGrid.innerHTML =
       '<li class="life-empty">Nothing on the shelf yet — items added to life-data.js appear here.</li>';
   } else {
-    lifeGrid.innerHTML = window.LIFE_ITEMS.map((item) => {
+    lifeGrid.innerHTML = items.map((item) => {
       const kind = ['image', 'file', 'note'].includes(item.kind) ? item.kind : 'note';
       return `<li class="life-card life-card--${kind}">
         ${kind === 'note' ? '' : media(item)}
