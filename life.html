@@ -1,15 +1,15 @@
 <!doctype html>
 <!--
-  CARL'S LIFE — the gallery page.
-  Items live in life-data.js; the files they point at go in life/.
-  The home page shows the newest few and links here for the rest.
+  CARL'S LIFE — the photo diary page.
+  The pages live in life/diary-1.jpg … diary-13.jpg (exported spreads from Canva).
+  Add a new <li class="diary-page"> below and drop the file in life/ to extend it.
 -->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f6f3ec" />
-    <meta name="description" content="Photos, letters and documents from Carl Pajarillo's life." />
+    <meta name="description" content="A photo diary by Carl Pajarillo — little moments, people and places." />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <title>Carl’s Life — Carl Pajarillo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="work.css" />
     <link rel="stylesheet" href="sections.css" />
+    <link rel="stylesheet" href="life.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -55,36 +56,102 @@
         <div class="wrap">
           <p class="eyebrow reveal">
             <span class="dot" aria-hidden="true"></span>
-            Section 04
+            Section 04 · Photo diary
           </p>
 
-          <h1 class="hero-title reveal">Carl’s <em>Life</em></h1>
+          <h1 class="hero-title reveal">Life, <em>lately.</em></h1>
 
           <div class="hero-meta">
             <div class="hero-col reveal">
-              <p class="hero-role">The shelf</p>
+              <p class="hero-role">Carl’s Life</p>
               <p class="hero-lede">
-                Photographs, letters, clippings and documents — the parts of a life that do not fit
-                into a case study. New items are added here as they arrive.
+                A collection of little moments, people, places, and everything in between.
+                Thirteen pages so far — new ones get added as they happen.
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" id="shelf">
+      <section class="section" id="diary">
         <div class="wrap">
           <header class="section-head reveal">
             <span class="section-index">04</span>
             <h2 class="section-title">Everything so far</h2>
-            <p class="section-note">Photos &amp; documents</p>
+            <p class="section-note">13 pages · 2026</p>
           </header>
 
-          <ol class="life-grid reveal" data-life-grid></ol>
+          <p class="life-intro reveal">
+            Every page is a spread from the diary. Tap one to open it full size.
+          </p>
 
-          <noscript>
-            <p class="life-empty">This shelf needs JavaScript enabled to show its items.</p>
-          </noscript>
+          <ol class="diary reveal">
+            <li class="diary-page">
+              <a href="life/diary-1.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-1.jpg" alt="Life, lately — the cover of Carl Pajarillo’s 2026 photo diary." decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-2.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-2.jpg" alt="January — Out after dark: night lights, a quick bite, and a photo together." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-3.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-3.jpg" alt="February — A night at the movies: a snapshot from the cinema and a look at what was showing." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-4.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-4.jpg" alt="March — A few stops along the way: a photo booth strip and a few scenes from being out and about." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-5.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-5.jpg" alt="Chapter 04 — Birthday cake at home and a group photo around the party spread." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-6.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-6.jpg" alt="Chapter 05 — A restaurant mirror shot, neon lights, and a meal around the table." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-7.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-7.jpg" alt="Chapter 06 — Monopoly, bowling, and a round of billiards." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-8.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-8.jpg" alt="Chapter 07 — One view in daylight and another under blue lights." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-9.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-9.jpg" alt="Chapter 08 — Studying IT at STI College Fairview and getting ready for OJT." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-10.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-10.jpg" alt="Chapter 09 — A stop for coffee, greens, and a look at frames." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-11.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-11.jpg" alt="Chapter 10 — A gym mirror shot, a look at sneakers, and a quick outfit photo." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-12.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-12.jpg" alt="Chapter 11 — A few candid shots from the camera roll." loading="lazy" decoding="async" />
+              </a>
+            </li>
+            <li class="diary-page">
+              <a href="life/diary-13.jpg" target="_blank" rel="noopener">
+                <img src="life/diary-13.jpg" alt="The last page — More life. More memories. More to come." loading="lazy" decoding="async" />
+              </a>
+            </li>
+          </ol>
 
           <p class="life-intro" style="margin-top: 2rem">
             <a class="header-cta" href="index.html">← Back to the portfolio</a>
@@ -101,7 +168,6 @@
       </div>
     </footer>
 
-    <script src="life-data.js"></script>
     <script src="main.js"></script>
   </body>
 </html>
