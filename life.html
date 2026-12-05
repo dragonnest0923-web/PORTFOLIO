@@ -1,0 +1,107 @@
+<!doctype html>
+<!--
+  CARL'S LIFE — the gallery page.
+  Items live in life-data.js; the files they point at go in life/.
+  The home page shows the newest few and links here for the rest.
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f3ec" />
+    <meta name="description" content="Photos, letters and documents from Carl's life." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <title>Carl’s Life — Photos &amp; Documents</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="work.css" />
+    <link rel="stylesheet" href="sections.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="index.html" aria-label="Carl — home">
+          <span class="brand-mark">C</span>
+          <span class="brand-name">Carl</span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Primary">
+          <a href="index.html#work">Work</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="life.html" aria-current="page">Carl’s Life</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+
+        <a class="header-cta" href="mailto:carl@example.com">
+          Get in touch
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 10 10 2M4 2h6v6" /></svg>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav">
+          <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i></span>
+          <span class="visually-hidden">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="wrap">
+          <p class="eyebrow reveal">
+            <span class="dot" aria-hidden="true"></span>
+            Section 04
+          </p>
+
+          <h1 class="hero-title reveal">Carl’s <em>Life</em></h1>
+
+          <div class="hero-meta">
+            <div class="hero-col reveal">
+              <p class="hero-role">The shelf</p>
+              <p class="hero-lede">
+                Photographs, letters, clippings and documents — the parts of a life that do not fit
+                into a case study. New items are added here as they arrive.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="shelf">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="section-index">04</span>
+            <h2 class="section-title">Everything so far</h2>
+            <p class="section-note">Photos &amp; documents</p>
+          </header>
+
+          <ol class="life-grid reveal" data-life-grid></ol>
+
+          <noscript>
+            <p class="life-empty">This shelf needs JavaScript enabled to show its items.</p>
+          </noscript>
+
+          <p class="life-intro" style="margin-top: 2rem">
+            <a class="header-cta" href="index.html">← Back to the portfolio</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span data-year>2026</span> Carl</p>
+        <p class="footer-note">Designed and built in the browser.</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="life-data.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
