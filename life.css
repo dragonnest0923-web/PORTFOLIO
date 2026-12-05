@@ -379,6 +379,56 @@ body.is-locked {
   transition: opacity 0.45s var(--ease) 0.3s, transform 0.45s var(--ease) 0.3s;
 }
 
+.lightbox-end-eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.lightbox-end-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 5vw, 2rem);
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.lightbox-end-note {
+  margin: 0.6rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.lightbox-end-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
+}
+
+.lightbox-end-actions button {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.lightbox-end-actions button:hover,
+.lightbox-end-actions button:focus-visible {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .lightbox-end-water,
   .lightbox-end-water i,
