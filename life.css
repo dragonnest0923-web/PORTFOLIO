@@ -21,20 +21,20 @@
   transform: scale(1.01);
 }
 
-/* Diary page — edge to edge so a spread can fill the screen.
-   The list sits outside .wrap: full viewport width, no gaps, no frames. */
+/* Diary page — the spreads sit in the same column as the rest of the
+   content, with a gutter around them and space between the pages. */
 .diary-section {
   padding-bottom: 0;
 }
 
 .diary {
   display: grid;
-  gap: 0;
+  gap: clamp(1.25rem, 3vw, 2.25rem);
   width: 100%;
-  margin: 0;
-  padding: 0;
+  max-width: var(--max);
+  margin: 0 auto;
+  padding-inline: var(--pad);
   list-style: none;
-  background: var(--paper-2);
 }
 
 .diary-page {
