@@ -1,4 +1,6 @@
-/* ─── Carl's Life: the photo diary ───────────────────────────────────── */
+/* ─── Carl's Life — the photo diary ─────────────────────────────────── */
+
+/* Home page teaser */
 .life-cover {
   display: block;
   border: 1px solid var(--line);
@@ -19,9 +21,20 @@
   transform: scale(1.01);
 }
 
+/* Diary page — edge to edge so a spread can fill the screen.
+   The list sits outside .wrap: full viewport width, no gaps, no frames. */
+.diary-section {
+  padding-bottom: 0;
+}
+
 .diary {
   display: grid;
-  gap: clamp(1rem, 2.5vw, 1.75rem);
+  gap: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--paper-2);
 }
 
 .diary-page {
@@ -30,20 +43,17 @@
 
 .diary-page a {
   display: block;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  overflow: hidden;
-  background: var(--paper-2);
-  transition: border-color 0.3s var(--ease);
-}
-
-.diary-page a:hover,
-.diary-page a:focus-visible {
-  border-color: var(--line-strong);
+  border: 0;
+  border-radius: 0;
+  background: none;
 }
 
 .diary-page img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.diary-foot {
+  padding-block: clamp(2rem, 5vw, 3.5rem);
 }
