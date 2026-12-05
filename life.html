@@ -5,7 +5,7 @@
   Each one carries data-diary and opens the slideshow modal (life.js)
   instead of a new tab. Add a new <li class="diary-page"> below and drop the
   file in life/ to extend it.
-  The list sits outside .wrap on purpose: it runs edge to edge full width.
+  The spreads keep a page margin, so the list sits outside .wrap on purpose.
 -->
 <html lang="en">
   <head>
@@ -183,6 +183,7 @@
         </figure>
         <div class="lightbox-bar">
           <p class="lightbox-count" aria-live="polite">1 / 13</p>
+          <button class="lightbox-turn" type="button" aria-label="Rotate page" aria-pressed="false">⟳</button>
           <p class="lightbox-hint">Esc to close — arrow keys to browse</p>
         </div>
       </div>
