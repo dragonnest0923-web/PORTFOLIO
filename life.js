@@ -54,9 +54,10 @@
   function hideEnd() {
     if (!endOpen()) return;
     endCard.classList.remove('is-open');
+    // Long enough for the water to drain and the overlay to fade.
     endTimer = window.setTimeout(function () {
       endCard.hidden = true;
-    }, 300);
+    }, 720);
   }
 
   // A page past the last one ends the show instead of wrapping round.
