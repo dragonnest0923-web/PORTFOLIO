@@ -227,3 +227,53 @@ body.is-locked {
     display: none;
   }
 }
+
+/* ─── Rotate control (phones and tablets) ──────────────────────────────
+   A 16:9 spread is tiny in portrait, so turning it lays the page on
+   its side and fills the height of the screen. Hidden on wide screens,
+   where the spread already fits comfortably. */
+.lightbox-turn {
+  display: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  font-size: 0.95rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-turn:hover,
+.lightbox-turn:focus-visible {
+  border-color: var(--ink);
+}
+
+.lightbox-dialog.is-turned {
+  width: min(100%, calc((100vh - 9.5rem) * 9 / 16));
+}
+
+.lightbox-dialog.is-turned .lightbox-frame {
+  position: relative;
+  display: block;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+}
+
+.lightbox-dialog.is-turned .lightbox-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 177.78%; /* the frame is 9/16, so 16/9 of its width */
+  max-width: none;
+  max-height: none;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+@media (max-width: 1024px) {
+  .lightbox-turn {
+    display: grid;
+  }
+}
