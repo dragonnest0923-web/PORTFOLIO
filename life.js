@@ -1,6 +1,7 @@
-/* Full-screen slideshow for the photo diary.
+/* Slideshow modal for the photo diary.
    Clicking a page opens it in place instead of a new tab; arrows, space,
-   click or swipe keys move through the 13 pages. Esc closes it. */
+   click or swipe keys move through the 13 pages. Esc closes it.
+   On phones and tablets the turn control lays a spread on its side. */
 (function () {
   var links = Array.prototype.slice.call(document.querySelectorAll('[data-diary]'));
   var box = document.getElementById('lightbox');
@@ -11,6 +12,8 @@
   var prevBtn = box.querySelector('.lightbox-prev');
   var nextBtn = box.querySelector('.lightbox-next');
   var closeBtn = box.querySelector('.lightbox-close');
+  var dialog = box.querySelector('.lightbox-dialog');
+  var turnBtn = box.querySelector('.lightbox-turn');
   var total = links.length;
   var index = 0;
   var lastFocus = null;
@@ -23,7 +26,13 @@
     counter.textContent = index + 1 + ' / ' + total;
   }
 
+  function setTurn(on) {
+    dialog.classList.toggle('is-turned', on);
+    if (turnBtn) turnBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+
   function open(i) {
+    setTurn(false);
     lastFocus = document.activeElement;
     show(i);
     box.hidden = false;
@@ -53,6 +62,21 @@
   });
 
   closeBtn.addEventListener('click', close);
+
+  if (turnBtn) {
+    turnBtn.addEventListener('click', function () {
+      setTurn(!dialog.classList.contains('is-turned'));
+    });
+  }
+
+  // A turned page only makes sense upright: drop it when the device
+  // goes back to landscape, and re-fit the card as the viewport changes.
+  window.addEventListener('resize', function () {
+    if (dialog.classList.contains('is-turned') && window.innerWidth > window.innerHeight) {
+      setTurn(false);
+    }
+  });
+
   prevBtn.addEventListener('click', function () {
     show(index - 1);
   });
