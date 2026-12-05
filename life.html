@@ -3,6 +3,7 @@
   CARL'S LIFE — the photo diary page.
   The pages live in life/diary-1.jpg … diary-13.jpg (exported spreads from Canva).
   Add a new <li class="diary-page"> below and drop the file in life/ to extend it.
+  The list sits outside .wrap on purpose: it runs edge to edge full width.
 -->
 <html lang="en">
   <head>
@@ -73,7 +74,7 @@
         </div>
       </section>
 
-      <section class="section" id="diary">
+      <section class="section diary-section" id="diary">
         <div class="wrap">
           <header class="section-head reveal">
             <span class="section-index">04</span>
@@ -82,80 +83,81 @@
           </header>
 
           <p class="life-intro reveal">
-            Every page is a spread from the diary. Tap one to open it full size.
+            Every page is a spread from the diary — scroll straight through, or tap a page to
+            open it full size.
           </p>
+        </div>
 
-          <ol class="diary reveal">
-            <li class="diary-page">
-              <a href="life/diary-1.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-1.jpg" alt="Life, lately — the cover of Carl Pajarillo’s 2026 photo diary." decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-2.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-2.jpg" alt="January — Out after dark: night lights, a quick bite, and a photo together." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-3.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-3.jpg" alt="February — A night at the movies: a snapshot from the cinema and a look at what was showing." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-4.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-4.jpg" alt="March — A few stops along the way: a photo booth strip and a few scenes from being out and about." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-5.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-5.jpg" alt="Chapter 04 — Birthday cake at home and a group photo around the party spread." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-6.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-6.jpg" alt="Chapter 05 — A restaurant mirror shot, neon lights, and a meal around the table." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-7.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-7.jpg" alt="Chapter 06 — Monopoly, bowling, and a round of billiards." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-8.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-8.jpg" alt="Chapter 07 — One view in daylight and another under blue lights." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-9.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-9.jpg" alt="Chapter 08 — Studying IT at STI College Fairview and getting ready for OJT." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-10.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-10.jpg" alt="Chapter 09 — A stop for coffee, greens, and a look at frames." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-11.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-11.jpg" alt="Chapter 10 — A gym mirror shot, a look at sneakers, and a quick outfit photo." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-12.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-12.jpg" alt="Chapter 11 — A few candid shots from the camera roll." loading="lazy" decoding="async" />
-              </a>
-            </li>
-            <li class="diary-page">
-              <a href="life/diary-13.jpg" target="_blank" rel="noopener">
-                <img src="life/diary-13.jpg" alt="The last page — More life. More memories. More to come." loading="lazy" decoding="async" />
-              </a>
-            </li>
-          </ol>
+        <ol class="diary">
+          <li class="diary-page">
+            <a href="life/diary-1.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-1.jpg" alt="Life, lately — the cover of Carl Pajarillo’s 2026 photo diary." decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-2.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-2.jpg" alt="January — Out after dark: night lights, a quick bite, and a photo together." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-3.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-3.jpg" alt="February — A night at the movies: a snapshot from the cinema and a look at what was showing." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-4.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-4.jpg" alt="March — A few stops along the way: a photo booth strip and a few scenes from being out and about." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-5.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-5.jpg" alt="Chapter 04 — Birthday cake at home and a group photo around the party spread." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-6.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-6.jpg" alt="Chapter 05 — A restaurant mirror shot, neon lights, and a meal around the table." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-7.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-7.jpg" alt="Chapter 06 — Monopoly, bowling, and a round of billiards." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-8.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-8.jpg" alt="Chapter 07 — One view in daylight and another under blue lights." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-9.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-9.jpg" alt="Chapter 08 — Studying IT at STI College Fairview and getting ready for OJT." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-10.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-10.jpg" alt="Chapter 09 — A stop for coffee, greens, and a look at frames." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-11.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-11.jpg" alt="Chapter 10 — A gym mirror shot, a look at sneakers, and a quick outfit photo." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-12.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-12.jpg" alt="Chapter 11 — A few candid shots from the camera roll." loading="lazy" decoding="async" />
+            </a>
+          </li>
+          <li class="diary-page">
+            <a href="life/diary-13.jpg" target="_blank" rel="noopener">
+              <img src="life/diary-13.jpg" alt="The last page — More life. More memories. More to come." loading="lazy" decoding="async" />
+            </a>
+          </li>
+        </ol>
 
-          <p class="life-intro" style="margin-top: 2rem">
-            <a class="header-cta" href="index.html">← Back to the portfolio</a>
-          </p>
+        <div class="wrap diary-foot">
+          <a class="header-cta" href="index.html">← Back to the portfolio</a>
         </div>
       </section>
     </main>
