@@ -277,3 +277,94 @@ body.is-locked {
     display: grid;
   }
 }
+
+/* ─── End of the diary ────────────────────────────────────────────────
+   Asking for a page past the last one fades this card in over the
+   slideshow, so the final spread is never replaced by a wrap around. */
+.lightbox-end {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 4vw, 2.75rem);
+  background: rgba(11, 12, 10, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.28s var(--ease), visibility 0.28s linear;
+}
+
+.lightbox-end[hidden] {
+  display: none;
+}
+
+.lightbox-end.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.lightbox-end-card {
+  width: min(24rem, 100%);
+  padding: clamp(1.5rem, 4vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  text-align: center;
+  transform: translateY(16px) scale(0.97);
+  transition: transform 0.38s var(--ease);
+}
+
+.lightbox-end.is-open .lightbox-end-card {
+  transform: none;
+}
+
+.lightbox-end-eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.lightbox-end-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 5vw, 2rem);
+  line-height: 1.1;
+  color: var(--ink);
+}
+
+.lightbox-end-note {
+  margin: 0.6rem 0 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.lightbox-end-actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
+}
+
+.lightbox-end-actions button {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.lightbox-end-actions button:hover,
+.lightbox-end-actions button:focus-visible {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
