@@ -1,9 +1,8 @@
 <!doctype html>
 <!--
-  EDIT GUIDE — the copy here is placeholder written to be replaced.
-  Still to swap in: Carl's real role line and intro, the location /
-  focus / status facts, the four projects, the about copy, the three
-  experience rows, the email address and the social links.
+  EDIT GUIDE — Carl's details are in; the rest is still placeholder.
+  Still to swap in: the four project cards, the email address and the
+  social links.
   Carl's Life items are edited in life-data.js; your files go in life/.
   Colours and type live in styles.css (:root variables).
 -->
@@ -12,9 +11,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f6f3ec" />
-    <meta name="description" content="Portfolio of Carl — product designer and front-end developer." />
+    <meta name="description" content="Portfolio of Carl Pajarillo — web systems student at STI College, building with HTML, CSS, JavaScript and Bootstrap." />
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <title>Carl — Product Designer &amp; Developer</title>
+    <title>Carl Pajarillo — Web Systems Student</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -28,9 +27,9 @@
 
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href="#top" aria-label="Carl — home">
-          <span class="brand-mark">C</span>
-          <span class="brand-name">Carl</span>
+        <a class="brand" href="#top" aria-label="Carl Pajarillo — home">
+          <span class="brand-mark">CP</span>
+          <span class="brand-name">Carl Pajarillo</span>
         </a>
 
         <nav class="nav" id="nav" aria-label="Primary">
@@ -61,22 +60,22 @@
             Portfolio — 2026
           </p>
 
-          <h1 class="hero-title reveal">Carl</h1>
+          <h1 class="hero-title reveal">Carl <em>Pajarillo</em></h1>
 
           <div class="hero-meta">
             <div class="hero-col reveal">
-              <p class="hero-role">Product designer &amp; front-end developer</p>
+              <p class="hero-role">Web systems student at STI College</p>
               <p class="hero-lede">
-                I design and build the interfaces small teams use every day — internal tools,
-                record systems, publishing platforms. I do the research, the layout and the
-                front-end myself, then get out of the content's way.
+                Hi, I'm Carl. I design and build clean websites and web apps with HTML, CSS,
+                JavaScript and Bootstrap — and I plan the interfaces in Figma before I write
+                a line of code.
               </p>
             </div>
 
             <dl class="hero-facts reveal">
-              <div><dt>Based in</dt><dd>Manila, Philippines</dd></div>
-              <div><dt>Focus</dt><dd>Product &amp; interface</dd></div>
-              <div><dt>Status</dt><dd>Open to select projects</dd></div>
+              <div><dt>Studying</dt><dd>Web systems at STI College</dd></div>
+              <div><dt>Building with</dt><dd>HTML, CSS, JavaScript, Bootstrap</dd></div>
+              <div><dt>Also</dt><dd>C#, Java and database management</dd></div>
             </dl>
           </div>
         </div>
@@ -84,10 +83,10 @@
 
       <div class="marquee" aria-hidden="true">
         <div class="marquee-track">
-          <span>Product design</span><span>Design systems</span><span>Front-end</span
-          ><span>Accessibility</span><span>Editorial layout</span><span>Motion</span>
-          <span>Product design</span><span>Design systems</span><span>Front-end</span
-          ><span>Accessibility</span><span>Editorial layout</span><span>Motion</span>
+          <span>HTML</span><span>CSS</span><span>JavaScript</span
+          ><span>Bootstrap</span><span>C#</span><span>Java</span>
+          <span>HTML</span><span>CSS</span><span>JavaScript</span
+          ><span>Bootstrap</span><span>C#</span><span>Java</span>
         </div>
       </div>
 
@@ -95,8 +94,8 @@
         <div class="wrap">
           <header class="section-head reveal">
             <span class="section-index">01</span>
-            <h2 class="section-title">Selected work</h2>
-            <p class="section-note">Four projects, 2023—2026</p>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-note">Coursework &amp; personal work</p>
           </header>
 
           <ol class="work-list">
@@ -106,16 +105,16 @@
                   <span class="work-num">01</span>
                 </div>
                 <div class="work-body">
-                  <p class="work-kicker">Design &amp; front-end · 2026</p>
-                  <h3 class="work-title">Northwind Atlas</h3>
+                  <p class="work-kicker">Personal project</p>
+                  <h3 class="work-title">This Portfolio</h3>
                   <p class="work-desc">
-                    An offline mapping tool for people who work out of signal range. Interface and
-                    front-end were mine, and it still runs on cheap tablets in the rain.
+                    The site you are reading: hand-written HTML, CSS and JavaScript with no
+                    framework and no build step, including the photo shelf I keep adding to.
                   </p>
                   <ul class="tags">
-                    <li>Product design</li>
-                    <li>React</li>
-                    <li>Offline data</li>
+                    <li>HTML &amp; CSS</li>
+                    <li>JavaScript</li>
+                    <li>Responsive</li>
                   </ul>
                 </div>
                 <span class="work-arrow" aria-hidden="true">↗</span>
@@ -128,17 +127,16 @@
                   <span class="work-num">02</span>
                 </div>
                 <div class="work-body">
-                  <p class="work-kicker">Design system · 2025</p>
-                  <h3 class="work-title">Ledger</h3>
+                  <p class="work-kicker">Personal project</p>
+                  <h3 class="work-title">spendTRCK</h3>
                   <p class="work-desc">
-                    A personal-finance app rebuilt on one type scale and one spacing scale. The
-                    interesting part was the cleanup: fewer components, clearer states, better
-                    contrast.
+                    An expense tracker I built to stop guessing where the money went — log a
+                    receipt, it reads the total, and the categories add themselves up.
                   </p>
                   <ul class="tags">
-                    <li>Design system</li>
+                    <li>React</li>
                     <li>TypeScript</li>
-                    <li>Documentation</li>
+                    <li>Supabase</li>
                   </ul>
                 </div>
                 <span class="work-arrow" aria-hidden="true">↗</span>
@@ -151,16 +149,16 @@
                   <span class="work-num">03</span>
                 </div>
                 <div class="work-body">
-                  <p class="work-kicker">Editorial platform · 2024</p>
-                  <h3 class="work-title">Field Notes</h3>
+                  <p class="work-kicker">Coursework</p>
+                  <h3 class="work-title">Enrolment System</h3>
                   <p class="work-desc">
-                    A slow-reading journal for a small research studio — long-form pieces, an audio
-                    version, and print styles good enough to post to a subscriber.
+                    A records system for students and subjects: forms for enrolment, a search that
+                    actually finds people, and a database underneath that keeps it honest.
                   </p>
                   <ul class="tags">
-                    <li>Editorial</li>
-                    <li>CSS architecture</li>
-                    <li>Print</li>
+                    <li>C#</li>
+                    <li>SQL</li>
+                    <li>Database design</li>
                   </ul>
                 </div>
                 <span class="work-arrow" aria-hidden="true">↗</span>
@@ -173,16 +171,16 @@
                   <span class="work-num">04</span>
                 </div>
                 <div class="work-body">
-                  <p class="work-kicker">Identity &amp; site · 2023</p>
-                  <h3 class="work-title">The Workshop</h3>
+                  <p class="work-kicker">Coursework</p>
+                  <h3 class="work-title">Weather Dashboard</h3>
                   <p class="work-desc">
-                    Naming, identity and a site for a two-person furniture workshop, plus the
-                    catalogue they still print every year.
+                    My first project that pulled live data from an API and laid it out with
+                    Bootstrap — a small page, but the one where fetch, JSON and CSS finally clicked.
                   </p>
                   <ul class="tags">
-                    <li>Identity</li>
-                    <li>Art direction</li>
-                    <li>Web</li>
+                    <li>JavaScript</li>
+                    <li>Bootstrap</li>
+                    <li>API</li>
                   </ul>
                 </div>
                 <span class="work-arrow" aria-hidden="true">↗</span>
@@ -201,31 +199,32 @@
 
           <div class="about-body">
             <p class="about-statement reveal">
-              I like problems where the interface is the product — where a good decision about
-              spacing or wording removes a whole screen.
+              I am a developer and designer building digital experiences that are as structured
+              and intentional as the ecosystem outside my window.
             </p>
             <div class="about-cols">
               <p class="reveal">
-                I started as a front-end developer, moved into product design, and never gave up
-                the code. That means I sketch in the browser early, test with real content, and
-                ship with the engineers rather than handing over a file.
+                Just like a forest thrives on a healthy ecosystem, I think good software needs
+                balance between intuitive design and solid code. I work in HTML, CSS, JavaScript,
+                Java and C#, and I am comfortable on both the back-end logic and the front-end
+                presentation.
               </p>
               <p class="reveal">
-                Most of my work is quiet: internal tools, records systems, publishing platforms.
-                I care about readability, keyboard access, and interfaces that still make sense
-                at 3× zoom or on a five-year-old phone.
+                Before I write a single line of code I map the user journey in Figma, so every
+                screen has a reason before it has a stylesheet. Most of what I build starts as
+                coursework and ends up as something I keep using.
               </p>
             </div>
 
             <div class="capabilities reveal">
               <h3 class="capabilities-title">What I do</h3>
               <ul class="capabilities-list">
-                <li>Product &amp; interaction design</li>
-                <li>Design systems &amp; tokens</li>
-                <li>Front-end: React, TypeScript, CSS</li>
-                <li>Accessibility &amp; semantics</li>
-                <li>Editorial &amp; type-led layout</li>
-                <li>Prototyping &amp; motion</li>
+                <li>HTML &amp; CSS</li>
+                <li>JavaScript &amp; Bootstrap</li>
+                <li>C# and Java</li>
+                <li>Database management</li>
+                <li>Responsive layout</li>
+                <li>Figma &amp; interface design</li>
               </ul>
             </div>
           </div>
@@ -236,41 +235,41 @@
         <div class="wrap">
           <header class="section-head reveal">
             <span class="section-index">03</span>
-            <h2 class="section-title">Experience</h2>
+            <h2 class="section-title">Education &amp; experience</h2>
           </header>
 
           <ol class="timeline">
             <li class="timeline-row reveal">
-              <span class="timeline-years">2023 — Now</span>
+              <span class="timeline-years">Now</span>
               <div class="timeline-role">
-                <h3>Independent</h3>
-                <p>Product designer &amp; developer</p>
+                <h3>STI College</h3>
+                <p>Web systems student</p>
               </div>
               <p class="timeline-note">
-                Design and build for small teams: research, interface, front-end, launch.
-                Usually one project at a time.
+                Coursework in web development, programming and database management — HTML, CSS,
+                JavaScript, C# and Java.
               </p>
             </li>
             <li class="timeline-row reveal">
-              <span class="timeline-years">2020 — 2023</span>
+              <span class="timeline-years">Ongoing</span>
               <div class="timeline-role">
-                <h3>Studio Lark</h3>
-                <p>Senior product designer</p>
+                <h3>Personal projects</h3>
+                <p>Building and shipping my own sites</p>
               </div>
               <p class="timeline-note">
-                Led the design system and a record-keeping product for caseworkers. Components,
-                docs and the accessibility work were mine.
+                This portfolio and an expense tracker built with React and Supabase — where the
+                coursework turns into something people can actually use.
               </p>
             </li>
             <li class="timeline-row reveal">
-              <span class="timeline-years">2017 — 2020</span>
+              <span class="timeline-years">Ongoing</span>
               <div class="timeline-role">
-                <h3>Northlight</h3>
-                <p>Front-end developer</p>
+                <h3>Figma &amp; design</h3>
+                <p>Planning interfaces before code</p>
               </div>
               <p class="timeline-note">
-                Rebuilt a publishing platform on accessible components and print styles. This is
-                where I learned CSS properly.
+                Mapping user journeys first, so every screen I build has a reason before it has a
+                stylesheet.
               </p>
             </li>
           </ol>
@@ -302,7 +301,7 @@
         <div class="wrap">
           <p class="contact-eyebrow reveal">
             <span class="dot" aria-hidden="true"></span>
-            Available from March 2026
+            Say hello
           </p>
           <h2 class="contact-title reveal">Have something<br /><em>in mind?</em></h2>
           <a class="contact-email reveal" href="mailto:carl@example.com">
@@ -310,7 +309,7 @@
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" /></svg>
           </a>
           <ul class="contact-links reveal">
-            <li><a href="#">GitHub</a></li>
+            <li><a href="https://github.com/dragonnest0923-web">GitHub</a></li>
             <li><a href="#">LinkedIn</a></li>
             <li><a href="#">Read.cv</a></li>
             <li><a href="#">Instagram</a></li>
@@ -321,8 +320,8 @@
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <p>© <span data-year>2026</span> Carl</p>
-        <p class="footer-note">Designed and built in the browser.</p>
+        <p>© <span data-year>2026</span> Carl Pajarillo</p>
+        <p class="footer-note">Designed for web systems coursework.</p>
         <a href="#top">Back to top ↑</a>
       </div>
     </footer>
